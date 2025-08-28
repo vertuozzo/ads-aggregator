@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "my-dummy-application",
+  "private_key_id": "2b4d63dfe94f9d76b8e05a058c699a96168d98d3",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQC+Mcebr4CqpG0Q\nPXfPUw1UyvnVNbYg0iIMXs5ylZ0ERCJhUD6CP23WCbm2NzWmecXXchg/U+dHqvQE\nRhA9Z0mKUGTzYTo66AJpEQbk6QXT9ysPbMRQA6eLOY74gO/l6TR2TsFT5JUGXW+U\nzb3qrRyVUa0V4vP5/QuEQwYNcI7nYxHcKn0kAI05O7bHZPxb+4BktWCFQ2MqFJn4\n+PLM841kGqgF6zBGrMrrfLhsNH9Q/ltgYAh5ZnRj5KOTXoaxcR/xzLI8wEed4O1s\nxgjF5Gp3yhoEhsltMoBBLa9W54G31Y5SWl94Qui/HnHmcI8153OuQE+dsj40/xdM\nD8ZTLH2hAgMBAAECggEAAqEBxTJCdSlfbA5rc+lOGX5SQHsU9MRuzcy4Lg+JG3Rd\nJMr1CDwb9q3M/DqsYkwT2t/j+6kbXOtdItt8kTq2oqOsl4wgH80R7nWaqqqZZuYH\nWXfbiU8Zn2Qo6KCwoDUOYXXCeJhD4pIDTzNeVQp2Rw6ZVcB8tpeDs5zxDhnAkexv\nqQJNKuCcRkchxaEJMoBTtPerq3WbGo0OLXlBkrBR1m5b0ZVVLQnPIkGpIBGwj3nj\nVEpCVajMOcap1COSImoj5K1FeMrr0F+TXcpblHb6+jTZtAxa7F8GvoEggORU0UZs\nek/jU5Tt/QRbDe/FeaKB4GMCl/gn0/Jq/ia/ywVv6QKBgQDScwY7us8H4sXLDrs2\nxoZwriocMfbMa/bpEH+6iTRCYvp9M+i3yXs4jV2ZXlyUizks4nlIhosUpKJCtmpS\nz4UZN9p3q+FjEffrnVuqn9g91Vts2o+7qfdvoTSLOHss8ZHeee9d9rGd6ML5q4CK\nisH37hKfTXuiLU3hX9S817LquQKBgQDnXG97rpBTUFcsih+zRmSlp6vnWUMIg+0X\nBjxgg+19lusuDSLcbKpwwU0u4qhwZTTUAnNy/6R55uzcxK3CEdDPSFR19uJTENV5\nq5pyQ2u+poIPXFJpghsQMTsFGSLCvw+C2GusWJ/KhE5hFJaryDlMKZ7E+/aob3pn\nQI22kaEWKQKBgDaPibssmIZD3eHiRNlTqQFHtjUvIvwmtZIBLAxRjBH2FVkmfxw/\nCUpFJFIh68C7Q6yGXslV0HMep87B+ljT4n8CQwqprjqAKxWT63MWE/sb+KMFGySd\nUUBIvBWoJA8n5hiW5l8nGS+GbB5Mv3urs9QyjfNtJDOMqVdYABChn4pJAoGBAMo7\nrF9KWXHZ+jk+izMjxvpeNA9HoSaiWu4TT1d2OnPbJbvdU6mlet6QuSzQhzen36Oq\neMv+1gCQcF8RtGi9Ne7aZKmwomjFgDSYYaqbcGT4GxveMVN0nL9sqRBtxkrAw4g2\nMPg3h4V4XSLS4llJ7Xu7rcK2FAdrWm1Cqhz58vrxAoGAIJcdrPLcg0tspfaE6gSp\n1lnqmol65J7L7kft/Wna189mE3xJbB72rOepIz2/hx8q0cWKUhYN5U9Z5pTAmtXi\nSdjs12qFDQum+0hLeihu95Aqt2ehyS+i4c4tOIAT0YlnGz3JG6pAIFbW/3L1ELyK\nl8y+VX19tVQWi4GBom5QBGw=\n-----END PRIVATE KEY-----\n",
+  "client_email": "my-dummy-application@appspot.gserviceaccount.com",
+  "client_id": "",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/my-dummy-application%40appspot.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
